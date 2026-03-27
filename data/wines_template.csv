@@ -1,0 +1,3 @@
+id,name,vintage,country,countryName,region,grape,shelf,position,description,review,rating,image
+1,Château Margaux,2015,🇫🇷,France,"Bordeaux, Margaux",Cabernet Sauvignon,0,1층 A-1,우아하고 섬세한 탄닌과 함께 검은 과일 제비꽃 그리고 미네랄의 복합적인 향이 특징인 그랑 크뤼 와인,완벽한 밸런스와 긴 여운,5,chateau_margaux_2015.png
+2,Opus One,2018,🇺🇸,USA,"Napa Valley, California",Cabernet Sauvignon Blend,0,1층 A-2,로버트 몬다비와 바론 필립 드 로칠드의 합작품,실크 같은 질감과 깊은 풍미의 조화,5,opus_one_2018.png

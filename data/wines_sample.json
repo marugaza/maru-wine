@@ -1,0 +1,48 @@
+{
+  "wines": [
+    {
+      "id": 1,
+      "name": "Château Margaux",
+      "vintage": 2015,
+      "country": "🇫🇷",
+      "countryName": "France",
+      "region": "Bordeaux, Margaux",
+      "grape": "Cabernet Sauvignon",
+      "shelf": 0,
+      "position": "1층 A-1",
+      "description": "우아하고 섬세한 탄닌과 함께 검은 과일, 제비꽃, 그리고 미네랄의 복합적인 향이 특징인 그랑 크뤼 와인",
+      "review": "완벽한 밸런스와 긴 여운, 마르고의 정수",
+      "rating": 5,
+      "image": "chateau_margaux_2015.png"
+    },
+    {
+      "id": 2,
+      "name": "Opus One",
+      "vintage": 2018,
+      "country": "🇺🇸",
+      "countryName": "USA",
+      "region": "Napa Valley, California",
+      "grape": "Cabernet Sauvignon Blend",
+      "shelf": 0,
+      "position": "1층 A-2",
+      "description": "로버트 몬다비와 바론 필립 드 로칠드의 합작품. 나파 밸리의 테루아를 담은 프리미엄 블렌드",
+      "review": "실크 같은 질감과 깊은 풍미의 조화",
+      "rating": 5,
+      "image": "opus_one_2018.png"
+    }
+  ],
+  "settings": {
+    "cellarModel": "까사비노 라벨뷰 CSV-WS180",
+    "totalShelves": 6,
+    "slotsPerShelf": 6,
+    "totalCapacity": 36
+  },
+  "shelfLayout": {
+    "shelf_0": "1층 - 프리미엄 레드 와인",
+    "shelf_1": "2층 - 화이트 & 샴페인",
+    "shelf_2": "3층 - 컬렉션 와인",
+    "shelf_3": "4층 - 보르도 셀렉션",
+    "shelf_4": "5층 - 이탈리아 & 스페인",
+    "shelf_5": "6층 - 신세계 와인"
+  }
+}
